@@ -116,7 +116,7 @@ const token=localStorage.getItem("token");
 useEffect(() => {
   if (!user) return;
 
-  fetch("http://localhost:5000/students",{
+  fetch("https://student-marks-hn42.onrender.com/students",{
   headers: {
     "Content-Type": "application/json",
     Authorization: `Bearer ${token}`
@@ -128,7 +128,7 @@ useEffect(() => {
 
 
 function LoginCheck(username,password){
-    fetch("http://localhost:5000/login", {
+    fetch("https://student-marks-hn42.onrender.com/login", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -478,7 +478,7 @@ function AddStudent() {
     grade: grade
   };
 
-  fetch("http://localhost:5000/add-students", {
+  fetch("https://student-marks-hn42.onrender.com/add-students", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
@@ -739,7 +739,7 @@ function UpdateMarksPage({currentStudent,setCurrentStudent,setStudents,setActive
  
 async function UpdateMarks() {
   try {
-    const res = await fetch("http://localhost:5000/update-marks", {
+    const res = await fetch("https://student-marks-hn42.onrender.com/update-marks", {
       method: "PUT",
       headers: {
         "Content-Type": "application/json"
@@ -921,7 +921,7 @@ async function UpdateMarks() {
 
 function EditProfile({currentStudent,setCurrentStudent,setStudents,setActivePage}){
   function UpdateStudent() {
-  fetch("http://localhost:5000/edit-student", {
+  fetch("https://student-marks-hn42.onrender.com/edit-student", {
     method: "PUT",
     headers: {
       "Content-Type": "application/json"
@@ -1044,7 +1044,7 @@ function EditProfile({currentStudent,setCurrentStudent,setStudents,setActivePage
 function DeleteStudent({currentStudent,setStudents,setActivePage }) {
 
 function Delete(){
-     fetch("http://localhost:5000/delete-student", {
+     fetch("https://student-marks-hn42.onrender.com/delete-student", {
     method: "DELETE",
     headers: {
       "Content-Type": "application/json"
