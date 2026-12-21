@@ -5,7 +5,8 @@ const marksSchmema = new mongoose.Schema({
   english: Number,
   science: Number,
   social: Number,
-  computer: Number
+  computer: Number,
+  evs:Number
 });
 const Marksdata = mongoose.model("marks", marksSchmema);
 module.exports = Marksdata;

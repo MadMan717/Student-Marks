@@ -112,7 +112,8 @@ app.put("/update-marks", async (req, res) => {
           english: updatedmarks.english,
           science: updatedmarks.science,
           social: updatedmarks.social,
-          computer: updatedmarks.computer
+          computer: updatedmarks.computer,
+          evs:100
         }
       },
       { new: true, upsert: true }
@@ -221,4 +222,9 @@ app.delete("/delete-student", async (req, res) => {
 
 app.listen(5000, () => {
   console.log("Server running on port 5000");
+
+  const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
 });
